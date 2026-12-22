@@ -3715,6 +3715,14 @@
     "featured": false
   },
   {
+    "name": "HomeSizeLab Tools",
+    "url": "https://homesizelab.com/tools/",
+    "description": "Thirteen free home-sizing calculators for TV viewing distance, rug size, dining room layout, ceiling fans, chandeliers and furniture fit, no signup required.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
